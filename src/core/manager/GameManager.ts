@@ -58,6 +58,8 @@ export class GameManager {
   private runId = 0;
   /** The one scene switch waiting for the end of this frame (later requests replace it). */
   private pending: (() => void) | null = null;
+  /** Background music instance, or null if not loaded yet. */
+  private backgroundMusic: Phaser.Sound.BaseSound | null = null;
 
   constructor(
     private readonly game: Phaser.Game,
@@ -78,6 +80,7 @@ export class GameManager {
 
   /** Called by the boot scene once the art is ready: the preroll ad (if on), then the URL or the menu. */
   boot(search: string): void {
+    this.startBackgroundMusic();
     void this.ads.start().then(() => this.bootNow(search));
   }
 
@@ -95,6 +98,32 @@ export class GameManager {
       if (this.playAdHoc(link.what, link.params)) return;
     }
     this.openMenu();
+  }
+
+  /** Load and play the background music, respecting the saved mute setting. */
+  private startBackgroundMusic(): void {
+    try {
+      const musicKey = 'bgm-main';
+      // The audio file is in assets/sfx/, and import.meta.glob will make it available
+      this.backgroundMusic = this.game.sound.add(musicKey, { loop: true, volume: 0.5 });
+      const save = loadSave();
+      if (!save.settings.musicMuted) {
+        this.backgroundMusic.play();
+      }
+    } catch (e) {
+      console.warn('Failed to start background music:', e);
+    }
+  }
+
+  /** Set whether background music is muted. */
+  setMusicMuted(muted: boolean): void {
+    if (this.backgroundMusic) {
+      if (muted) {
+        this.backgroundMusic.stop();
+      } else {
+        this.backgroundMusic.play();
+      }
+    }
   }
 
   // ---------------------------------------------------------------------------

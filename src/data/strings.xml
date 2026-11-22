@@ -57,6 +57,7 @@
     <s id="menu.rowInfoDone" en="{date}  ·  {mode}  ·  DONE">{date}  ·  {mode}  ·  শেষ</s>
     <s id="menu.setting" en="{label}: {value}">{label}: {value}</s>
     <s id="menu.buzz" en="BUZZ">কম্পন</s>
+    <s id="menu.music" en="MUSIC">সঙ্গীত</s>
   </group>
 
   <!-- Names of steps that aren't levels (used if they are listed as chapters). -->

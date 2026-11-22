@@ -6,9 +6,9 @@ The whole game is **2D top-down**. There are two playable mechanics: **stealth**
 
 | # | Chapter | Mode |
 |---|---|---|
-| 1 | Childhood in Dhaka | Cinematic |
-| 2 | Sargodha: stealing maltas | Stealth (tutorial) |
-| 3 | Sargodha: the friend is freed | Cinematic |
+| 1 | Childhood in Dhaka | Cinematic | -- From birth to school cinema;
+| 2 | Sargodha: stealing maltas | Stealth (tutorial) | -- gameplay -- friend got caught -- 
+| 3 | Sargodha: the friend is freed | Cinematic | -- friend freed --> got commisioned as pilot
 | 4 | Risalpur: first flight | Flight (tutorial) |
 | 5 | 1967: dogfight, crash, parachute | Flight |
 | 6 | 1971: Dhaka and Ramnagar | Cinematic |
@@ -18,6 +18,36 @@ The whole game is **2D top-down**. There are two playable mechanics: **stealth**
 | 10 | 20 August: stopping the T-33 | Short interaction, then cinematic |
 | 11 | 20 August: the last flight | Flight |
 | 12 | Family, liberation, Bir Sreshtho | Cinematic |
+
+---
+
+## Level Progression & Story
+
+1. **Childhood in Dhaka** — Cinematic establishing Matiur's childhood and early life in Dhaka. Sets the emotional foundation for the story. 
+scenes:
+ Matuir   
+
+2. **Sargodha: stealing maltas** — Stealth gameplay (tutorial). Matiur and his friends sneak into an orchard at night to steal fruit while avoiding watchmen. One friend gets caught, leading into the next chapter.
+
+3. **Sargodha: the friend is freed** — Cinematic. The captured friend is released and recruits Matiur into the Air Force as a pilot.
+
+4. **Risalpur: first flight** — Flight gameplay (tutorial). Matiur takes his first flight lesson under an instructor's guidance, learning throttle, climbing, turning, stalling, and landing.
+
+5. **1967: dogfight, crash, parachute** — Flight gameplay. Matiur dogfights with his friend's plane, terrain becomes increasingly hostile, engine fails, and he ejects and drifts down by parachute.
+
+6. **1971: Dhaka and Ramnagar** — Cinematic. Time jumps to 1971. Matiur learns of the partition of Pakistan and his new mission.
+
+7. **Masroor base: flight schedule** — Stealth gameplay. Matiur sneaks into the operations office to read the flight schedule and discover when a student pilot flies solo.
+
+8. **Masroor base: runway layout** — Stealth gameplay. Matiur sneaks into the control room or map room to read the runway and taxiway layout.
+
+9. **Air Force hospital: chloroform** — Stealth gameplay. Matiur infiltrates the pharmacy to steal chloroform, navigating around nurses and orderlies.
+
+10. **20 August: stopping the T-33** — Short interactive sequence. Matiur drives to the taxiway, then signals the plane to stop. The conversation and chloroform delivery play as cinematic.
+
+11. **20 August: the last flight** — Flight gameplay. Matiur takes off in the stolen T-33 and flies low toward the border. The controls struggle against him as he fights to keep the plane level while racing toward freedom. The crash is scripted; he ejects.
+
+12. **Family, liberation, Bir Sreshtho** — Cinematic. Matiur reunites with family after liberation. Ends with his recognition as a national hero.
 
 ---
 

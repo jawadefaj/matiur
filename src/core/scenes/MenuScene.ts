@@ -151,6 +151,17 @@ export class MenuScene extends Phaser.Scene {
       label: () => t('menu.setting', { label: t('menu.buzz'), value: loadSave().settings.haptics ? t('ui.on') : t('ui.off') }),
       next: () => updateSettings({ haptics: !loadSave().settings.haptics }),
     });
+    toggles.push({
+      label: () => t('menu.setting', { label: t('menu.music'), value: loadSave().settings.musicMuted ? t('ui.off') : t('ui.on') }),
+      next: () => {
+        const newMuted = !loadSave().settings.musicMuted;
+        updateSettings({ musicMuted: newMuted });
+        // Apply the mute to the game sound immediately
+        if (this.gm) {
+          this.gm.setMusicMuted(newMuted);
+        }
+      },
+    });
     toggles.forEach((t, i) => {
       const x = i % 2 === 0 ? 30 : 185;
       const b: Button = this.buttons.add(

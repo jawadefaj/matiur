@@ -20,6 +20,8 @@ export class BootScene extends Phaser.Scene {
     // A GIF menu background is loaded as bytes: Phaser would show only its first frame.
     const bg = gmOf(this).parts.game.menuBackground;
     if (bg && typeof bg === 'object') this.load.binary(MENU_GIF_KEY, bg.gif);
+    // Load background music
+    this.load.audio('bgm-main', 'assets/sfx/8bit-muktiro-mondiro-sopanotale-ajoy-bardhan-instrumental-music-rsapziyp_w2ea04vI.wav');
     for (const r of Object.values(gmOf(this).parts.runtimes)) r.preload?.(this);
   }
 

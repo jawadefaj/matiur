@@ -23,5 +23,5 @@ jobs:
       - run: npm run build
       - name: Videos are 20 MB or less
         run: |
-          big=$(find assets/video -type f \( -name '*.mp4' -o -name '*.webm' \) -size +20M)
-          if [ -n "$big" ]; then echo "These videos are over 20 MB (see assets/video/README.md):"; echo "$big"; exit 1; fi
+          big=$(find assets/videos -type f \( -name '*.mp4' -o -name '*.webm' \) -size +20M)
+          if [ -n "$big" ]; then echo "These videos are over 20 MB (see assets/videos/README.md):"; echo "$big"; exit 1; fi

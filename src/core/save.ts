@@ -9,6 +9,8 @@ export interface Settings {
   lang: 'en' | 'bn';
   /** Phone vibration on hits and crashes (see vibrate()). */
   haptics: boolean;
+  /** Background music on or off. */
+  musicMuted: boolean;
 }
 
 /** One episode's progress. Step ids are the ids in the episode file. */
@@ -57,7 +59,7 @@ export function defaultSave(): SaveData {
     unlockedEpisodes: [],
     episodes: {},
     archiveCards: [],
-    settings: { lang: 'en', haptics: true },
+    settings: { lang: 'en', haptics: true, musicMuted: false },
     mechanics: {},
   };
 }
