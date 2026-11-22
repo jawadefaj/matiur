@@ -15,7 +15,7 @@ describe('save', () => {
     expect(save.unlockedEpisodes).toEqual(['ep2']);
     // The old Episode 2's sortie step ids (see migrateV1).
     expect(save.episodes.ep2.completed).toEqual(['sortie-1', 'sortie-3']);
-    expect(save.settings).toEqual({ lang: 'bn', haptics: false });
+    expect(save.settings).toEqual({ lang: 'bn', haptics: false, musicMuted: false });
     expect(save.mechanics).toEqual({ flight: { gunsMode: 'hold' } });
   });
 
@@ -35,7 +35,7 @@ describe('save', () => {
   it('fills in fields a v2 save lacks', () => {
     const { save, source } = parseSave(JSON.stringify({ version: 2, episodes: { ep2: { completed: ['a'], seen: [], finished: false, stats: {} } } }));
     expect(source).toBe('v2');
-    expect(save.settings).toEqual({ lang: 'en', haptics: true });
+    expect(save.settings).toEqual({ lang: 'en', haptics: true, musicMuted: false });
     expect(save.mechanics).toEqual({});
     expect(save.archiveCards).toEqual([]);
     expect(save.episodes.ep2.completed).toEqual(['a']);
